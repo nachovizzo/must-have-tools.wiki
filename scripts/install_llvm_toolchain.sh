@@ -42,6 +42,8 @@ sudo apt-get install -yy clang-${LLVM_VERSION} \
 sudo apt-get install -yy lldb-${LLVM_VERSION}
 # lld (linker)
 sudo apt-get install -yy lld-${LLVM_VERSION}
+# libc++
+sudo apt-get install -yy libc++-${LLVM_VERSION}-dev libc++abi-${LLVM_VERSION}-dev
 # OpenMP
 sudo apt-get install -yy libomp-${LLVM_VERSION}-dev
 
