@@ -6,8 +6,6 @@ _Note 2:_ This guide assumes that you have installed an Ubuntu 20.04 distributio
 
 After you have a working Ubuntu you can start reading this guide.
 
-[[_TOC_]]
-
 ## Things you _must_ have
 
 <details>
