@@ -83,7 +83,6 @@ sudo apt update
 sudo apt install git build-essential cmake cppcheck clang-format clang-tidy clangd
 ```
 
-**NOTE2:** If you are using Ubuntu 20.04 (that will be released by end of April 2020) you can skip this step
 </details>
 
 <details>
